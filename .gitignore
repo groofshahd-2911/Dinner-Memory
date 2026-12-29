@@ -1,0 +1,10 @@
+.deps/
+.venv/
+.env*
+*.pem
+*.key
+secrets.*
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.pyc
